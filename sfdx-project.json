@@ -8,15 +8,15 @@
       "path": "src/apexframework",
       "default": false,
       "package": "ApexFramework",
-      "versionName": "ver 1.5.0",
-      "versionNumber": "1.5.0.NEXT"
+      "versionName": "ver 1.5.2",
+      "versionNumber": "1.5.2.NEXT"
     }
   ],
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "59.0",
+  "sourceApiVersion": "65.0",
   "packageAliases": {
-    "ApexFramework": "0Ho3a000000k9bwCAA",
+    "ApexFramework": "0Ho1U000000fxnnSAA",
     "ApexFramework@1.0.0-3": "04t3a000000LcyfAAC",
     "ApexFramework@1.1.0-2": "04t3a000001enUIAAY",
     "ApexFramework@1.1.1-1": "04t3a000001enVfAAI",
@@ -28,6 +28,7 @@
     "ApexFramework@1.3.0-5": "04t3a0000000cCaAAI",
     "ApexFramework@1.3.0-6": "04t3a0000000cCfAAI",
     "ApexFramework@1.3.0-7": "04t3a00000238WyAAI",
-    "ApexFramework@1.4.0-1": "04t3a000001qXiBAAU"
+    "ApexFramework@1.4.0-1": "04t3a000001qXiBAAU",
+    "ApexFramework@1.5.2-1": "04tPe0000013ttpIAA"
   }
 }
