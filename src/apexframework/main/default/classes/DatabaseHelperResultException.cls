@@ -101,10 +101,19 @@ public abstract without sharing class DatabaseHelperResultException extends Exce
      * @return a Database.Error copy of this result
      */
     public Database.Error getError() {
-        ignoreStackTraceString = true;
-        String s = JSON.serialize(this,true);
-        ignoreStackTraceString = false;
-        return (Database.Error)JSON.deserialize(s,Database.Error.class);
+        // Serialize a plain DTO — Exception subclasses cannot be JSON-serialized
+        // on API 65.0+ ("Type unsupported in JSON: ResultException").
+        ErrorDto dto = new ErrorDto();
+        dto.message = message;
+        dto.statusCode = statusCode;
+        dto.fields = fields;
+        return (Database.Error)JSON.deserialize(JSON.serialize(dto, true), Database.Error.class);
+    }
+
+    private class ErrorDto {
+        public String message;
+        public StatusCode statusCode;
+        public String[] fields;
     }
 
     /**
